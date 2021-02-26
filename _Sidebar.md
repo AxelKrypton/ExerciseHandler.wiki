@@ -1,11 +1,11 @@
-### Exercise Handler
+#### Exercise Handler
 
-* [:house: Home](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/home)
+* &nbsp; [:house: Home](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/home)
 
-* [Prerequisites](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Prerequisites)
+* &nbsp; [Prerequisites](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Prerequisites)
 
-* [Overview: how it works](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/How-it-works)
+* &nbsp; [Overview: how it works](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/How-it-works)
 
-* [The LaTeX theme](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/The-LaTeX-theme)
+* &nbsp; [The LaTeX theme](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/The-LaTeX-theme)
 
-* [FAQs](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Frequently-Asked-Questions)
+* &nbsp; [FAQs](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Frequently-Asked-Questions)

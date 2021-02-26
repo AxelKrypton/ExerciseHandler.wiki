@@ -1,5 +1,5 @@
 The LaTeX theme is used internally by the `Exercise Handler` and the user does not need to be aware about the commands defined in it.
-The only exception regards the `exercise` and the `solution` environments, which have been already described in the [general overview](https://github.com/AG-Philipsen/ExerciseHandler/wiki/How-it-works#producing-new-exercises).
+The only exception regards the `exercise` and the `solution` environments, which have been already described in the [general overview](How-it-works#producing-new-exercises).
 
 However, the LaTeX theme is the only way to customise the layout of the lecture documents and, therefore, it is worth describing it in more detail.
 Actually, to provide a new theme, it is crucial to provide a set of commands and environments with a fixed number and type of arguments.

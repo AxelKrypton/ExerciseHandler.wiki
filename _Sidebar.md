@@ -2,10 +2,10 @@
 
 * &nbsp; [:house: Home](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/home)
 
-* &nbsp; [Prerequisites](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Prerequisites)
+* &nbsp; [:page_facing_up: Prerequisites](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Prerequisites)
 
-* &nbsp; [Overview: how it works](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/How-it-works)
+* &nbsp; [:book: Overview: how it works](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/How-it-works)
 
-* &nbsp; [The LaTeX theme](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/The-LaTeX-theme)
+* &nbsp; [:sunrise_over_mountains: The LaTeX theme](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/The-LaTeX-theme)
 
-* &nbsp; [FAQs](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Frequently-Asked-Questions)
+* &nbsp; [:question: FAQs](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/wikis/Frequently-Asked-Questions)

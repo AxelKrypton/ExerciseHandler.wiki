@@ -45,7 +45,7 @@ Many folders and some files will be created.
 
 Afterwards, open the `TexLocaldefs.tex` file and fill it out.
 Most of information shall be put in the `%__DEFINITIONS__%` block and it will be used to compose the header of the documents.
-Read [here](https://github.com/AG-Philipsen/ExerciseHandler/wiki/How-it-works#behindScene) for more information about the `%__XXX__%` blocks.
+Read [here](How-it-works#behindScene) for more information about the `%__XXX__%` blocks.
 
 :warning: &nbsp; Never edit or delete such blocks :heavy_exclamation_mark:
 
@@ -61,7 +61,7 @@ Possible languages to be passed to the `babel` package in the `\PassOptionsToPac
 
 ## The main options
 
-As already described in the [README](https://github.com/AG-Philipsen/ExerciseHandler), the `Exercise Handler` behaviour is changed using command line options and running it with the `-h` one gives access to the helper.
+As already described in the [README](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/tree/master), the `Exercise Handler` behaviour is changed using command line options and running it with the `-h` one gives access to the helper.
 To give an idea about the main functionality let us describe here in the following the main use cases.
 
 ### Producing new exercises
@@ -71,7 +71,7 @@ If the name of the new file (with or without `.tex` extension) is not provided o
 Then a new *empty* exercise file and a new corresponding *empty* solution file are created in the **Exercises** and **Solutions** folders, respectively.
 
 Here, *empty* does not mean completely blank.
-The new exercise and solution files contain four `%__XXX__%` blocks, whose meaning will be discussed [later](https://github.com/AG-Philipsen/ExerciseHandler/wiki/How-it-works#behindScene).
+The new exercise and solution files contain four `%__XXX__%` blocks, whose meaning will be discussed [later](How-it-works#behindScene).
 
 :warning: &nbsp; Never edit or delete such blocks :heavy_exclamation_mark:
 
@@ -173,8 +173,8 @@ Doing so would be, in principle, enough to get a final pdf, but it would also me
 Said differently, we would probably upset those user who, knowing LaTeX but not `bash`, would feel hindered from implementing any change to the pdf layout.
 Moreover, if a change of the layout implied a change of the `bash` code, it would be impossible to have different layouts in a neat way.
 Therefore, we decided to associate a *LaTeX theme* to the lecture, which contains all the LaTeX commands used in the documents production.
-In this way, extensive customisations are possible, having *only* to respect the commands signature ([here](https://github.com/AG-Philipsen/ExerciseHandler/wiki/The-LaTeX-theme) you can find a detailed description).
-When the [setup](https://github.com/AG-Philipsen/ExerciseHandler/wiki/How-it-works#setup) of the script is run, the theme is copied to the lecture folder.
+In this way, extensive customisations are possible, having *only* to respect the commands signature ([here](The-LaTeX-theme) you can find a detailed description).
+When the [setup](How-it-works#setup) of the script is run, the theme is copied to the lecture folder.
 The user can provide her/his own theme using the `-t` option, but if none is specified a default one provided together with the `Exercise Handler` is used.
 It is of course possible to use the default theme as starting point for later modifications.
 
@@ -188,7 +188,7 @@ In it the `\PassOptionsToPackage{option}{package}` should be used to pass option
 
 Despite the `%__OPTIONS__%` blocks may help to avoid package options clashes, errors due to the way the packages are loaded could still occur.
 And, unfortunately, it is not so uncommon.
-The package `hyperref`, just to mention one, is by far the one causing most conflicts (refer to section 6 of [its README](http://mirrors.ctan.org/macros/latex/contrib/hyperref/README.pdf) for an almost complete list).
+The package `hyperref`, just to mention one, is by far the one causing most conflicts (refer to section 9 of [its manual](https://ctan.space-pro.be/tex-archive/macros/latex/contrib/hyperref/doc/hyperref-doc.pdf) for an almost complete list).
 Now, considering that each exercise could, in principle, include some packages, it may happen that typesetting an exercise sheet with the same exercises in a different order may break down the compilation.
 This is a severe, hard-to-fix problem, of which we are perfectly aware.
 We speculated a bit about how to automatically check a list of packages, but we are pretty sure that a stable, long-term solution does not exist, just because new package with new conflicts could be released in the future.

@@ -1,6 +1,6 @@
 # The Exercise Handler
 
-Thinking in terms of long-period work effectiveness and sustainability is a key for productivity:heavy_exclamation_mark:
+Thinking in terms of long-period work effectiveness and sustainability is a key for productivity :bangbang:
 
 Having to typeset weekly exercise sheets for a lecture, to provide solutions for them, to keep track of students presence, to prepare the exam at the end of a semester are typical tasks of researchers, who, in parallel, should do their own work.
 Already to accomplish such a work from scratch is tough, but it can become even worse if the lecturer decides to reuse some old excercises, contained in some wild, compressed directory, which requires courage to be opened.

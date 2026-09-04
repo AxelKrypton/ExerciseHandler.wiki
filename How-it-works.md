@@ -61,7 +61,7 @@ Possible languages to be passed to the `babel` package in the `\PassOptionsToPac
 
 ## The main options
 
-As already described in the [README](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/ExerciseHandler/-/tree/master), the `Exercise Handler` behaviour is changed using command line options and running it with the `-h` one gives access to the helper.
+As already described in the [README](https://github.com/AxelKrypton/ExerciseHandler), the `Exercise Handler` behaviour is changed using command line options and running it with the `-h` one gives access to the helper.
 To give an idea about the main functionality let us describe here in the following the main use cases.
 
 ### Producing new exercises
